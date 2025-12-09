@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prince Anonymous Designs | Graphic Designer</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Link for icons (Font Awesome) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="logo">
+            <a href=""><img src="Logo.jpg" alt="Logo">
+            <h2>Prince Anonymous Designs</h2></a>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a>
+            <div class="line"></div></li>
+            <li><a href="#portfolio">Portfolio</a>
+            <div class="line"></div></li>
+            <li><a href="#about">About</a>
+            <div class="line"></div></li>
+            <li><a href="#contact">Contact</a>
+                <div class="line"></div>
+            </li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>I Create <span class="highlight">Beautiful Designs</span></h1>
+            <p>Graphic Designer specializing in logos, branding & digital art</p>
+            <a href="#portfolio" class="btn">View My Work</a>
+        </div>
+        <div class="hero-image">
+            <!-- Add your photo or illustration here -->
+            <!-- <img src="Logo.jpg" alt="Prince Anonymous Designs"> -->
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio">
+        <h2 class="section-title">My Portfolio</h2>
+        <div class="portfolio-grid">
+            <!-- Project 1 -->
+            <div class="project">
+                <a href="Works/Prince Anonymous Designs.png"><img src="Works/Prince Anonymous Designs.png" alt="Project 1"></a>
+                <div class="project-info">
+                    <h3>Business Flyers Designs</h3>
+                    <p>Brand identity for Tech Company</p>
+                </div>
+            </div>
+            <div class="project">
+                <a href="Works/DADDY BIRTHDAY LATEST.jpg"><img src="Works/DADDY BIRTHDAY LATEST.jpg" alt="50th Birthday Designs"></a>
+                <div class="project-info">
+                    <h3>Minimalist 50th Birthday Collection</h3>
+                    <p>Clean, modern 50th bithday design with matching social media graphics and WhatsApp flyers</p>
+                </div> 
+            </div>
+            <div class="project">
+                <a href="Works/TIZZY 2.jpg"><img src="Works/TIZZY 2.jpg" alt="Classic Barber Logo"></a>
+                <div class="project-info">
+                    <h3>Barber Shop Logo</h3>
+                    <p>"Classic barber shop logo with intertwined scissors and comb symbolizing precision craftsmanship"</p> </div>
+                </div>      
+            </div>
+            
+            
+        </div>
+
+        <div class="portfolio-grid">
+            <!-- Project 1 -->
+            <div class="project">
+                <a href="Works/Induction New.jpg"><img src="Works/Induction New.jpg" alt="University Induction Flyer"></a>
+                <div class="project-info">
+                    <h3>University Induction Flyer</h3>
+                    <p>Vibrant induction kit for university Student including orientation schedule, campus map, and faculty
+                    introductions with engaging visual elements.</p>
+                </div>
+             </div>
+            <div class="project">
+                <a href="Works/BSF WEEK .png"><img src="Works/BSF WEEK .png" alt="Project 1"></a>
+                <div class="project-info">
+                    <h3>Church Programme Flyer</h3>
+                    <p>Series of vibrant flyers for a 7-day church Programme, combining spiritual images to attract both youth and adult congregation members.</p>
+                </div>
+            </div>
+
+            <div class="project">
+                <a href="Works/KEMI AYOBAMI WIC .jpg"><img src="Works/KEMI AYOBAMI WIC .jpg" alt="Classic Barber Logo"></a>
+                <div class="project-info">
+                    <h3>Church Wedding Flyer</h3>
+                    <p>Elegant invitation for a wedding ceremony featuring stained glass motifs,
+            classic typography, and formal church protocol details including seating
+            arrangements and procession order.</p>
+                </div>
+            </div>
+        </div>
+        
+        
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-content">
+            <p>I am a passionate graphic designer who loves building bold brand identities and clear visual systems. I combine strategic thinking
+                with hands-on craft — from logos and packaging to social campaigns. I love turning ideas into engaging designs. 
+            </p>
+            <div class="skills">
+                <h3>My Skills</h3>
+                <ul>
+                    <li>Logo Design</li>
+                    <li>Brand Identity</li>
+                    <li>Flyer Design</li>
+                    <li><i class="fab fa-adobe"></i> Adobe Photoshop</li>
+                    <li><i class="fab fa-adobe"></i> Adobe Illustrator</li>
+                    <li>Canva Pro</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+<!-- Contact Section -->
+<section id="contact" class="contact">
+    <h2 class="section-title">Get In Touch</h2>
+    <div class="contact-content">
+        <p>Ready to bring your ideas to life? Let's work together!</p>
+        <div class="contact-info">
+            <p><i class="fas fa-envelope"></i> princeanonymousdesigns@gmail.com</p>
+            <p><i class="fas fa-phone"></i> +234 704 244 8253</p>
+        </div>
+
+        <!-- Netlify Form - WORKING VERSION -->
+        <form name="contact" method="POST" data-netlify="true" class="contact-form">
+            <!-- Required by Netlify -->
+            <input type="hidden" name="form-name" value="contact">
+
+            <!-- Named inputs (Netlify captures these) -->
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+            <textarea name="message" placeholder="Your Message" rows="4" required></textarea>
+
+            <button type="submit" class="btn">Send Message</button>
+        </form>
+    </div>
+</section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025       P.A Designs. All rights reserved.</p>
+        <div class="social-links">
+            <a href="https://www.facebook.com/princeanonymousdesigns"><i class="fab fa-facebook"></i></a>
+            <a href="https://www.instagram.com/princeanonymousdesigns"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.tiktok.com/princeanonymousdesigns"><i class="fab fa-tiktok"></i></a>
+        </div>
+    </footer>
+
+    <!-- Link to JavaScript file (we'll add minimal JS later) -->
+    <script src="script.js"></script>
+</body>
+</html>
